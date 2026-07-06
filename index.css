@@ -1,0 +1,102 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(20, 10, 10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.icon{
+color: rgb(61, 61, 143);
+width: 20px;
+margin-left: px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    column-gap: 600px;
+}
+.a-aa a :hover{
+    color: brown;
+}
+.a-aa a{
+    text-decoration: none;
+    column-gap: 40px;
+    flex-direction: row;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+}
+.picture img{
+    width: 200px;
+    height:200px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+.picture p{
+    color: aliceblue;
+}
+.picture h1{
+    color: rgb(27, 56, 63);
+}
+.but{
+    margin: 30px;
+}
+.get-in{
+    padding: 6px;
+    border-radius: 50px;
+    border-collapse: collapse;
+}
+.c-v{
+    padding: 6px;
+    border-radius: 50px;
+    background-color: rgb(29, 8, 8);
+    color: aliceblue;
+    border-collapse: collapse;
+    border-style: groove;
+}
+.experience{
+    color: aliceblue;
+}
+.bi-filetype-html{
+    color: aliceblue;
+    padding: 20px;
+}
+.bi-filetype-css{
+    color: aliceblue;
+    padding: 20px;
+}
+.bi-javascript{
+    color: aliceblue;
+} 
+
+.iconn{
+    margin: 30px;
+}
+.pro{
+    color: rgb(25, 65, 65);
+}
+.ui img{
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.ex{
+    color: rgb(25, 61, 50);
+}
+.ui{
+    margin: 30px;
+    display: flex;
+    column-gap: 40px;
+}
+.build{
+    color: aliceblue;
+    margin: 20px;
+}
